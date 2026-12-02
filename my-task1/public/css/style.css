@@ -1,0 +1,190 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px;
+    background: #f4f6f9;
+    color: #263238;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #172554;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #334155;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body > a {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 16px;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+tr:hover td {
+    background: #f8fafc;
+}
+
+form {
+    max-width: 600px;
+    margin: 20px 0;
+    padding: 22px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+img {
+    max-width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+p {
+    line-height: 1.6;
+}
+.inline-form {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.inline-form button {
+    margin: 0 0 0 6px;
+}
+.details-card {
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 3px 12px #00000010;
+}
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dashboard-grid li a {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 3px 12px #00000010;
+    font-size: 18px;
+}
+
+.dashboard-grid li a strong {
+    color: #172554;
+    font-size: 28px;
+}
+
+.revenue-card {
+    max-width: 400px;
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 10px;
+    background: #172554;
+    color: white;
+}
+
+.revenue-card h2 {
+    margin-top: 0;
+    color: white;
+}
+
+.revenue-card p {
+    margin-bottom: 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.recent-orders {
+    display: grid;
+    gap: 12px;
+}
+
+.recent-order {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 3px 12px #00000010;
+}
